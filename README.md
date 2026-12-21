@@ -4,5 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mehrotramansi9/dailydsa/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/mehrotramansi9/dailydsa/tree/master/0038-count-and-say) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mehrotramansi9/dailydsa/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mehrotramansi9/dailydsa/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
